@@ -115,7 +115,7 @@ _OKT = None
 def _okt():
     global _OKT
     if _OKT is None:
-        from konlpy.tag import Okt
+        from coda_engine.nlp.morph import Okt   # Kiwi 어댑터(KoNLPy 대체)
         _OKT = Okt()
     return _OKT
 
